@@ -15,3 +15,5 @@ git config --global user.name "name"  -- to add user name
 
 git commit -m "message" -- to commit with messages
 git commit -ma "message" -- to add commit with messages
+git blame demo.git --- check who made changes into file 
+

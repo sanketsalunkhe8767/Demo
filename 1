@@ -1,0 +1,16 @@
+#!/bin/bash
+
+
+cd /home/sanket/sysout
+
+ls -lrt *.txt -exec rm {} \;
+
+if [ $? = 0 ] then
+
+echo "all file are removed from sysout dir"
+
+else 
+
+echo "files are not removed"
+
+fi

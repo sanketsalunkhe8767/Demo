@@ -48,11 +48,19 @@ git commit --amend--no-edit > No need to unwanted comments make changes in same 
 
 git rebase master > to rebase the branch data 
 
+git tag V1 > add tags to comiit it 
+git tag ID V09
+git push origin tag name > to push tag name 
+git tag tagname --> for recent commit we can add multiple tags to same cmmit id 
+git push origin --tags --> To add all tages to Crepo
+git tag --delete tag --> to delete tag localy
+git push origin -d V1.09 --> to delete tag from Crepo as well 
+git tag --delete tag tag tag --> to delete multiple tags 
+git push origin -d tags name --> to delete from remote repo 
 
+staging area fro temp work 
 
+git stash --> to stash uncomplete work provide temp space to store uncomplete work 
+git stash list -- check list
+git stash pop -- to unstash file 
 
-
-
-
-
- 

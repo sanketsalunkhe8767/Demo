@@ -1,0 +1,58 @@
+
+
+
+git cmds 
+
+git init --- initlize git repo within dir
+git add . --- to add file into git repo
+git status --- show status
+git show --- branch name
+git push -u origin <branch name> --- push all file to git hub 
+git log -- check git logs
+
+git config --global user.email "mail" -- to add user mail 
+git config --global user.name "name"  -- to add user name 
+
+git commit -m "message" -- to commit with messages
+git commit -ma "message" -- to add commit with messages
+git blame demo.git --- check who made changes into file 
+
+git diff -- show diff between working and staging area
+git diff HEAD -- which not availe in staging area 
+git diff --cached or staged -- between commit and staging area diff 
+
+git diff HEAD~1 HEAD --- check diff between 1 and 2nd commit diff 
+
+git branch <branch name> --- create new branch 
+git checkout branch1 -- to switch branch
+
+git checkout -b branch2 -- checkout from exesting branch to new branch 
+git branch -m <old> <new> -- to change/modify branch name
+           -d --- to delete branch
+
+git branch -a -- check all brancheds from the remote repo 
+git log --onleline -- check how much commit are done in branch
+
+git merge branch1 --- make sure u are in master branch with which branch want to merge 
+
+3 type of merge
+fast forward merge -- git merge <branch_name >--- done all changes
+no fast forward merge -- git merge branch1 --no-ff > add extra commit it will open editor 
+3 way merge -- merge + exrea commit + no editor -- git merge <branchnaem> -m "message" 
+
+git branch -D or -d <branch> -- to delete branch 
+
+git commit --amend--no-edit > No need to unwanted comments make changes in same commit
+
+# For rebase u need to be in where to rebase branch go into that like want to merge to master than be in demo branch 
+
+git rebase master > to rebase the branch data 
+
+
+
+
+
+
+
+
+ 
